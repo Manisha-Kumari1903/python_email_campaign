@@ -1,0 +1,16 @@
+# VBLP Email Campaign (Python)
+
+Files:
+- send_emails.py  - the program
+- recipients.csv  - Name,Email ID (replace with real addresses before sending)
+
+Run from inside this folder:
+
+    python3 send_emails.py preview                              # print all emails, sends nothing
+    python3 send_emails.py preview > Email_Preview_Output.txt   # save preview for HR
+    python3 send_emails.py test                                 # sends ONE email to yourself
+    python3 send_emails.py send                                 # sends to everyone (asks for YES)
+
+Sending uses Gmail. You need an App Password (not your normal password):
+Google Account -> Security -> 2-Step Verification on -> myaccount.google.com/apppasswords
+The password is typed at a hidden prompt and is never stored in the code.
